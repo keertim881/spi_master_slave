@@ -1,0 +1,7 @@
+Running: xsim.dir/spi_master_slave_tb_behav/xsimk.exe -simmode gui -wdb spi_master_slave_tb_behav.wdb -simrunnum 0 -socket 50336
+Design successfully loaded
+Design Loading Memory Usage: 28772 KB (Peak: 28772 KB)
+Design Loading CPU Usage: 1342 ms
+Simulation completed
+Simulation Memory Usage: 29436 KB (Peak: 29436 KB)
+Simulation CPU Usage: 1593 ms
